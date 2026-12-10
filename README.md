@@ -89,16 +89,13 @@ The belt is absent from custom/editable systems.
   <tr>
     <td width="50%" valign="top">
       <img src="assets/curated-systems/tatooine.webp" alt="Artistic illustration of Tatooine's desert planet beneath two stars; not to scale" width="100%">
-    </td>
-    <td width="50%" valign="top">
+      <br>
       <strong>Curated star systems</strong><br>
       Load nine ready-to-explore systems, from Tatooine's twin suns and
       idealized binary experiments to illustrative models of TRAPPIST-1,
       Kepler-16, and other observed systems. Follow their N-body motion,
       observe from a planet, or edit the model. Return to the original Solar
-      preset at any time.<br>
-      <em>Tatooine artwork is an artistic impression, not an observation or
-      a to-scale simulation screenshot.</em>
+      preset at any time.
     </td>
   </tr>
 </table>
